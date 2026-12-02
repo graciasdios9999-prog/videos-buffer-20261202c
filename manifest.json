@@ -1,0 +1,26 @@
+[
+  {
+    "key": "ia-turritopsis",
+    "file": "/workspace/artifacts/videos/ia-turritopsis.mp4",
+    "duration": 116.47,
+    "title": "2026: El animal que reinicia su propia vida",
+    "category": "15",
+    "voice": "es-MX-DaliaNeural"
+  },
+  {
+    "key": "refugio-pedro",
+    "file": "/workspace/artifacts/videos/refugio-pedro.mp4",
+    "duration": 122.73,
+    "title": "2026: Dio un paso y el agua no fue el final",
+    "category": "27",
+    "voice": "es-MX-JorgeNeural"
+  },
+  {
+    "key": "anatomia-estornudo",
+    "file": "/workspace/artifacts/videos/anatomia-estornudo.mp4",
+    "duration": 121.03,
+    "title": "2026: El reflejo que te cierra los ojos",
+    "category": "27",
+    "voice": "es-CO-SalomeNeural"
+  }
+]
